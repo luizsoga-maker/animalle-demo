@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Animalle: banho e tosa, veterinária e pet shop no Paraíso</title>
+<meta name="description" content="Proposta de site para a Animalle, pet shop, banho e tosa e clínica veterinária no Paraíso, em São Paulo.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07121f">
+<meta property="og:title" content="Animalle, vista pelos olhos deles">
+<meta property="og:description" content="Proposta de site. Banho e tosa, clínica veterinária e pet shop no Paraíso.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23f2d65c'/><path d='M16 4Q24 16 16 28Q8 16 16 4' fill='%2307121f'/></svg>">
+<link rel="preload" href="f/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="i/olho-m.webp" as="image" media="(max-aspect-ratio: 1/1)">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#clinica">Pular a abertura</a>
+
+<header class="topo">
+  <a class="logo" href="#inicio" aria-label="Animalle, voltar ao início"><img src="i/logo.webp" width="520" height="300" alt="Animalle"></a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<nav id="menu" class="menu" aria-label="Principal" inert>
+  <button class="fecha" type="button">Fechar</button>
+  <ul>
+    <li><a href="#cena-tosa">Banho e tosa</a></li>
+    <li><a href="#clinica">Clínica veterinária</a></li>
+    <li><a href="#planos">Planos de saúde</a></li>
+    <li><a href="#cena-loja">Pet shop</a></li>
+    <li><a href="#promocoes">Promoções</a></li>
+    <li><a href="#agendar">Agendar e endereço</a></li>
+  </ul>
+  <p><a href="tel:+551125975685">(11) 2597-5685</a></p>
+</nav>
+
+<main>
+<section class="filme" id="inicio" aria-label="Abertura">
+  <div class="palco">
+    <canvas id="tela" aria-hidden="true"></canvas>
+    <div class="falas">
+      <div class="fala" data-cena="0">
+        <h1>Veja como ele vê.</h1>
+        <p>Banho e tosa, clínica veterinária e pet shop no Paraíso, em São Paulo.</p>
+      </div>
+      <div class="fala" data-cena="1">
+        <h2>Aqui ele é da família.</h2>
+        <p>Desde 2010, cada pet que chega é recebido como parte da casa.</p>
+      </div>
+      <div class="fala" data-cena="2">
+        <h2>Banho com olhar de clínica.</h2>
+        <p>Ouvidos limpos e unhas cortadas já fazem parte. Se a equipe nota algo na pele, nos ouvidos ou no comportamento, chama a veterinária.</p>
+      </div>
+      <div class="fala" data-cena="3">
+        <h2>Cuidar antes de doer.</h2>
+        <p>Consultas, vacinas, exames e centro cirúrgico equipado, com anestesia inalatória.</p>
+      </div>
+      <div class="fala" data-cena="4">
+        <h2>A gente busca e leva de volta.</h2>
+        <p>Sem tempo de sair? Combine o leva e traz pelo WhatsApp.</p>
+      </div>
+      <div class="fala" data-cena="5">
+        <h2>A nossa loja, pelos olhos do cão.</h2>
+        <p>Arraste sobre a foto. Cães enxergam bem o azul e o amarelo, e o vermelho vira um tom amarelado. Na dúvida, leve o brinquedo azul.</p>
+      </div>
+    </div>
+  </div>
+  <i class="marco" id="cena-tosa" data-ir="2"></i>
+  <i class="marco" id="cena-loja" data-ir="5"></i>
+</section>
+
+<section class="claro quem">
+  <figure><img src="i/vet.webp" width="900" height="1300" loading="lazy" alt="Veterinária da Animalle sorrindo no consultório, com o diploma da USP na parede"></figure>
+  <div>
+    <h2>Quem olha por ele</h2>
+    <p class="grande">A paixão pelos animais veio primeiro. O diploma da FMVZ‑USP, em 2005. A Animalle, em 2010.</p>
+    <p>De lá para cá, a ideia continua a mesma: orientação em que dá para confiar, prevenção e atenção aos detalhes do dia a dia.</p>
+  </div>
+</section>
+
+<section class="claro clinica" id="clinica">
+  <h2>Do que ele precisa?</h2>
+  <p class="intro">Toque em uma ou mais opções e pergunte direto pelo WhatsApp.</p>
+  <div class="lista" role="group" aria-label="Especialidades">
+    <button type="button" aria-pressed="false">Clínico-geral</button>
+    <button type="button" aria-pressed="false">Vacinação</button>
+    <button type="button" aria-pressed="false">Exames laboratoriais</button>
+    <button type="button" aria-pressed="false">Ultrassonografia</button>
+    <button type="button" aria-pressed="false">Dermatologia</button>
+    <button type="button" aria-pressed="false">Cardiologia</button>
+    <button type="button" aria-pressed="false">Oftalmologia</button>
+    <button type="button" aria-pressed="false">Odontologia</button>
+    <button type="button" aria-pressed="false">Ortopedia</button>
+    <button type="button" aria-pressed="false">Neurologia</button>
+    <button type="button" aria-pressed="false">Endocrinologia</button>
+    <button type="button" aria-pressed="false">Cirurgias</button>
+  </div>
+  <a class="botao escuro" id="perguntar" href="https://wa.me/5511944930843" target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+
+  <div class="planos" id="planos">
+    <h3>Tem plano de saúde pet?</h3>
+    <p>Consultas com clínico-geral e vacinas também são atendidas por estes planos:</p>
+    <ul><li>Pet Health</li><li>Dog Life</li><li>Pet Life</li><li>Wevets</li><li>Meu Pet Care</li><li>Pet Mais Vida</li></ul>
+  </div>
+</section>
+
+<section class="promo" id="promocoes">
+  <article>
+    <img src="i/shihtzu.webp" width="800" height="1063" loading="lazy" alt="Shih-tzu de pelo longo com laços amarelos depois do banho na Animalle">
+    <div><h2>Quatro banhos, 10% de desconto</h2>
+    <p>Pagamento antecipado, no Pix ou em dinheiro. Um pacote por pet, sem prazo para usar.</p></div>
+  </article>
+  <article>
+    <img src="i/branquinho.webp" width="900" height="1200" loading="lazy" alt="Cachorro branco com laços lilás na mesa de tosa da Animalle">
+    <div><h2>Indicou um amigo, ganhou um banho</h2>
+    <p>Seu amigo conhece a Animalle e o presente fica com o seu pet.</p></div>
+  </article>
+</section>
+
+<section class="fim" id="agendar">
+  <div class="ceu">
+    <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <h2>No fim do dia, ele volta para você.</h2>
+  </div>
+  <form class="pedido" id="pedido">
+    <h3>Vamos marcar?</h3>
+    <fieldset><legend>Quem vem?</legend>
+      <div class="chips">
+        <label><input type="radio" name="pet" value="cachorro" checked><span>Cachorro</span></label>
+        <label><input type="radio" name="pet" value="gato"><span>Gato</span></label>
+      </div></fieldset>
+    <fieldset><legend>Para quê?</legend>
+      <div class="chips">
+        <label><input type="checkbox" name="serv" value="banho" checked><span>Banho</span></label>
+        <label><input type="checkbox" name="serv" value="tosa"><span>Tosa</span></label>
+        <label><input type="checkbox" name="serv" value="consulta"><span>Consulta</span></label>
+        <label><input type="checkbox" name="serv" value="vacina"><span>Vacina</span></label>
+        <label><input type="checkbox" name="serv" value="leva e traz"><span>Leva e traz</span></label>
+      </div></fieldset>
+    <label class="campo">Nome do pet <input name="nome" type="text" autocomplete="off" maxlength="40" placeholder="Opcional"></label>
+    <output class="balao" for="pedido"></output>
+    <button class="botao" type="submit">Abrir no WhatsApp</button>
+  </form>
+  <address>
+    <p><strong>Rua Abílio Soares, 796</strong><br>Paraíso, São Paulo, SP, 04005-000<br>
+    <a href="https://www.google.com/maps/search/?api=1&query=Animalle+Pet+Shop+Rua+Abilio+Soares+796+Sao+Paulo" target="_blank" rel="noopener">Ver no mapa</a></p>
+    <p><a href="tel:+551125975685">(11) 2597-5685</a><br><a href="https://wa.me/5511944930843" target="_blank" rel="noopener">(11) 94493-0843, WhatsApp</a><br><a href="mailto:animalle@animalle.com">animalle@animalle.com</a></p>
+    <p><a href="https://www.instagram.com/animallevet/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/animallepetshop" target="_blank" rel="noopener">Facebook</a></p>
+  </address>
+  <p class="nota">Proposta de demonstração. O site oficial é <a href="https://www.animalle.com">animalle.com</a>. Vídeos ilustrativos: Mixkit.</p>
+</section>
+</main>
+
+<a class="botao fixo" id="fixo" href="#agendar">Agendar</a>
+<script src="filme.js" defer></script>
+<script src="pagina.js" defer></script>
+</body>
+</html>
