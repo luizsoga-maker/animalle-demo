@@ -30,9 +30,9 @@
   const form = $('#pedido'), balao = $('.balao');
   const texto = () => { const d = new FormData(form), s = d.getAll('serv'), n = d.get('nome').trim(), pet = d.get('pet');
     return `Olá! Gostaria de marcar ${s.length ? junta(s) : 'um horário'} para ${n ? `${n}, meu ${pet}` : `meu ${pet}`}. Quais horários vocês têm?`; };
-  const mostra = () => { balao.textContent = texto(); };
+  const mostra = () => { const t = texto(); balao.textContent = t; $('#enviar').href = ZAP + encodeURIComponent(t); };
   form.addEventListener('input', mostra); mostra();
-  form.addEventListener('submit', e => { e.preventDefault(); window.open(ZAP + encodeURIComponent(texto()), '_blank', 'noopener'); });
+  form.addEventListener('submit', e => { e.preventDefault(); $('#enviar').click(); });
 
   // pôr do sol e botão fixo
   const video = $('.ceu video'), calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
